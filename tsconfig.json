@@ -4,5 +4,5 @@
     "strict": true, "skipLibCheck": true, "noEmit": true,
     "lib": ["ES2023", "DOM"], "types": ["node"]
   },
-  "include": ["db/**/*.ts", "server/**/*.ts", "netlify/functions/**/*.mts", "web/**/*.ts", "tests/**/*.ts", "drizzle.config.ts"]
+  "include": ["db/**/*.ts", "server/**/*.ts", "api/**/*.ts", "netlify/functions/**/*.mts", "web/**/*.ts", "tests/**/*.ts", "drizzle.config.ts"]
 }

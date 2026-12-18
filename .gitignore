@@ -13,3 +13,11 @@ __pycache__/
 *.migration.json
 *.sqlite
 *.sqlite3.backup
+dist/
+build/
+.next/
+.venv/
+.env
+.env.local
+.vercel/
+*.pyc
